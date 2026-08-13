@@ -27,7 +27,7 @@ Respuestas a las preguntas del laboratorio
   ("Missing parentheses in call to 'print'").
 """
 
-NOMBRE = "Adrián"
+NOMBRE = "Adrian"
 
 
 def saludo() -> str:

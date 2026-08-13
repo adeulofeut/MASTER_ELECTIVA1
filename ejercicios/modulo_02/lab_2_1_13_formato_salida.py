@@ -81,7 +81,7 @@ if __name__ == "__main__":
     print(FLECHA)
 
     print()
-    print(escalar(FLECHA, 2))
+    print(escalar(FLECHA, 5))
 
     print()
-    print(lado_a_lado(FLECHA, 2))
+    print(lado_a_lado(FLECHA, 4))
