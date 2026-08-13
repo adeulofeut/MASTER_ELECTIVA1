@@ -3,6 +3,8 @@
 Repositorio de ejercicios de la certificación de Python. Los ejercicios se organizan
 por semana/clase y cada uno tiene su test automático con `pytest`.
 
+> Aún no hay ejercicios cargados: el repo tiene solo la estructura, a la espera del taller.
+
 ## Estructura
 
 ```
@@ -37,20 +39,20 @@ pip install -r requirements.txt
 ```bash
 pytest                        # todos
 pytest tests/test_semana_01.py    # una semana
-pytest -k suma                # un ejercicio concreto
+pytest -k nombre_funcion      # un ejercicio concreto
 pytest -v                     # detalle de cada caso
 ```
 
 ## Añadir una semana nueva
 
-1. `Copy-Item -Recurse plantilla\semana_XX ejercicios\semana_03` (o copia la carpeta a mano).
-2. Escribe los enunciados en `ejercicios/semana_03/README.md`.
+1. `Copy-Item -Recurse plantilla\semana_XX ejercicios\semana_01` (o copia la carpeta a mano).
+2. Escribe los enunciados en `ejercicios/semana_01/README.md`.
 3. Crea un `ejercicio_NN.py` por ejercicio.
-4. Copia `plantilla/test_semana_XX.py` a `tests/test_semana_03.py` y ajusta los imports.
+4. Copia `plantilla/test_semana_XX.py` a `tests/test_semana_01.py` y ajusta los imports.
 5. `pytest` y a commitear.
 
 ## Índice de semanas
 
 | Semana | Tema | Ejercicios |
 |--------|------|-----------|
-| [01](ejercicios/semana_01/) | Fundamentos: tipos, condicionales, bucles | 3 |
+| _(pendiente)_ | | |
